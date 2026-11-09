@@ -15,14 +15,12 @@ int main()
     struct Student s[3];
     int i, max = 0;
 
-    // Read student details
     for (i = 0; i < 3; i++)
     {
         printf("Enter name, roll number and marks of student %d:\n", i + 1);
         scanf("%49s %d %d", s[i].name, &s[i].roll, &s[i].marks);
     }
 
-    // Find student with highest marks
     for (i = 1; i < 3; i++)
     {
         if (s[i].marks > s[max].marks)
@@ -31,7 +29,6 @@ int main()
         }
     }
 
-    // Display topper
     printf("Topper: %s (Marks: %d)", s[max].name, s[max].marks);
 
     return 0;
